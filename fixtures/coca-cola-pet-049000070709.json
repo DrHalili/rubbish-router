@@ -1,0 +1,13 @@
+{
+  "url": "https://www.coca-colacompany.com/products/coca-cola-pet-500ml",
+  "title": "Coca-Cola 500ml PET bottle",
+  "brand": "Coca-Cola",
+  "size": "500ml",
+  "excerpt": "UPC 049000070709 500ml Coca-Cola Country of Origin: United States Manufacturer: Coca-Cola PET bottle Gross weight 535 g Net weight 500 g Packaging weight 35 g",
+  "html": "<html><body><div>UPC: 049000070709 Product: Coca-Cola 500ml PET bottle Container: PET bottle Packaging weight: 35 g Country of Origin: United States Gross: 535 g Net: 500 g</div></body></html>",
+  "type": "each",
+  "packageShape": "bottle",
+  "packageMaterial": "PET",
+  "grossG": 535,
+  "netG": 500
+}

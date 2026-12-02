@@ -1,0 +1,17 @@
+{
+  "barcode": "034000002405",
+  "name": "Hershey’s Milk Chocolate Candy Bar",
+  "brand": "Hershey’s",
+  "size": "1.55 oz",
+  "country": "United States",
+  "source": "https://igotyourcandy.com/products/hersheys-candy-bar-plain-1-55oz-36ct",
+  "originText": "UPC: 034000002405 · Made in the USA",
+  "candidate": {
+    "name": "West Hershey plant",
+    "city": "Hershey",
+    "location": "West Hershey plant, Hershey, Pennsylvania, United States",
+    "sourceUrl": "https://www.thehersheycompany.com/en_us/home/about-us/the-company/plant-locations.html",
+    "excerpt": "Hershey identifies West Hershey as a manufacturing site for its Milk Chocolate bars.",
+    "scope": "product_family"
+  }
+}

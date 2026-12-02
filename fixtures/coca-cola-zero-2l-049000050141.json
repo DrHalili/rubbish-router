@@ -1,0 +1,24 @@
+{
+  "barcode": "049000050141",
+  "name": "Coca-Cola Zero Sugar",
+  "brand": "Coca-Cola",
+  "size": "2 L",
+  "source": "https://www.target.com/p/-/A-12953516",
+  "material": "Plastic (resin unverified)",
+  "shape": "bottle",
+  "modeledMaterial": "PET",
+  "freightReferences": [
+    {
+      "name": "Los Angeles, California",
+      "location": "Los Angeles, California, United States",
+      "scope": "brand_facility",
+      "sourceUrl": "https://www.reyescocacola.com/newsroom/reyes-coca-cola-bottling-continues-investment-in-california-as-coca-cola-celebrates-140-years"
+    },
+    {
+      "name": "Chattanooga, Tennessee",
+      "location": "Chattanooga, Tennessee, United States",
+      "scope": "brand_facility",
+      "sourceUrl": "https://cocacolaunited.com/locations/chattanooga-2/"
+    }
+  ]
+}

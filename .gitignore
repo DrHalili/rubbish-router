@@ -1,0 +1,6 @@
+.rubbish-router-state.json*
+.env
+.env.*
+.DS_Store
+.refresh-backup.*
+local-record-test.json

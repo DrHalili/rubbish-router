@@ -1,0 +1,20 @@
+{
+  "country": "Philippines",
+  "capacity": {
+    "value": "700 mL",
+    "scope": "product_family",
+    "url": "https://www.kulturafilipino.com/products/ube-cream-liqueur-700ml"
+  },
+  "originSource": {
+    "url": "https://www.ubecreamliqueur.co/",
+    "excerpt": "Crafted in the Philippines using one of the country's most iconic ingredients",
+    "scope": "product_family",
+    "provenance": "reference"
+  },
+  "packaging": {
+    "url": "https://verification.fda.gov.ph/All_FoodProductsview.php?ACCOUNTCODE=FR-4000007839236&export=pdf",
+    "excerpt": "Agimat at Ugat Ube Cream Liqueur 20% alc/vol. Glass bottle.",
+    "scope": "product_family",
+    "provenance": "reference"
+  }
+}

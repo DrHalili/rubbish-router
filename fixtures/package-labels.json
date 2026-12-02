@@ -1,0 +1,33 @@
+{
+  "06978800032498": {
+    "barcode": "6978800032498",
+    "productName": "Hello Kitty Go to the Beach Series Watch",
+    "brand": "MOETCH / MiniLike",
+    "model": "26SB-003",
+    "country": "China",
+    "originText": "MADE IN CHINA",
+    "manufacturer": "Guangzhou Moetch Cultural & Creative Co., Ltd.",
+    "manufacturerLocation": "Guangzhou, Guangdong, China",
+    "packageForm": "Box",
+    "construction": [
+      { "kind": "productMaterial", "component": "Dial", "value": "Zinc alloy" },
+      { "kind": "productComponent", "component": "Crystal material listed", "value": "Glass, ABS" },
+      { "kind": "productComponent", "component": "Strap materials listed across the series", "value": "Leather / sea island silk / resin / alloy" },
+      { "kind": "productComponent", "component": "Button battery", "value": "LR626" }
+    ]
+  },
+  "00792148027116": {
+    "barcode": "792148027116",
+    "productName": "Bellone Lazio Bianco White Wine",
+    "brand": "Casale del Giglio",
+    "size": "750 mL",
+    "country": "Italy",
+    "originText": "LE FERRIERE - APRILIA - ITALIA - PRODUCT OF ITALY",
+    "manufacturer": "Casale del Giglio",
+    "manufacturerLocation": "Le Ferriere, Aprilia, Italy",
+    "source": "https://www.casaledelgiglio.it/en/bellone/",
+    "packageForm": "Bottle",
+    "modeledMaterial": "Glass",
+    "construction": []
+  }
+}

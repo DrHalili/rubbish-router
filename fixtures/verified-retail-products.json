@@ -1,0 +1,27 @@
+{
+  "00036000542899": {
+    "barcode": "036000542899",
+    "productName": "Kleenex Soothing Lotion Facial Tissues",
+    "brand": "Kleenex",
+    "size": "4 boxes × 60 tissues",
+    "retailPackWeightG": 580.6,
+    "packageShape": "Box",
+    "packageStyle": "Upright",
+    "packageEvidence": "The manufacturer spec shows four upright facial tissue boxes with 60 tissues each.",
+    "country": "United States",
+    "source": "https://www.webstaurantstore.com/documents/specsheets/5003fc54289_105428903_na_fc_en_ca.pdf",
+    "originEvidence": "Package UPC: 036000542899. Country of Origin: United States.",
+    "construction": [
+      {
+        "component": "Tissue sheets",
+        "value": "Three-ply wood-pulp tissue",
+        "url": "https://www.kleenex.com/en-ca/products/lotion-facial-tissues-cube-box"
+      },
+      {
+        "component": "Tissue lotion",
+        "value": "Lotion containing aloe, coconut oil, and vitamin E",
+        "url": "https://www.kleenex.com/en-us/about-us/faq"
+      }
+    ]
+  }
+}

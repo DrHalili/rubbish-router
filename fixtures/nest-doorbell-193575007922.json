@@ -1,0 +1,20 @@
+{
+  "barcode": "193575007922",
+  "name": "Google Nest Doorbell (battery) — Snow GA01318-US",
+  "brand": "Google",
+  "retailModel": "GA01318-US",
+  "hardwareModel": "GWX3T",
+  "identitySource": "https://www.zoro.com/google-nest-doorbell-battery-snow-ga01318-us/i/G208998601/",
+  "source": "https://www.gstatic.com/gumdrop/sustainability/nest-doorbell-battery-product-enviromental-report.pdf",
+  "deviceWeightG": 206,
+  "lifecycleKg": 20,
+  "years": 5,
+  "parts": [
+    { "component": "Battery", "material": "Lithium-ion polymer battery", "weightG": 95 },
+    { "component": "Plastic parts", "material": "Plastic (resin unspecified)", "weightG": 72 },
+    { "component": "Electronics", "material": "Electronics", "weightG": 17 },
+    { "component": "Steel", "material": "Steel", "weightG": 12 },
+    { "component": "Other parts", "material": "Other materials (unspecified)", "weightG": 10 }
+  ],
+  "recyclingSource": "https://storage.googleapis.com/support-kms-prod/PJCAcqV0oA1qz1vrqYgXw0Kp25p1IEMTtj1N"
+}

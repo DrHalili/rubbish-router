@@ -1,0 +1,17 @@
+{
+  "barcode": "034000002399",
+  "name": "Hershey’s Cookies ’n’ Creme Candy Bar",
+  "brand": "Hershey’s",
+  "size": "1.55 oz",
+  "country": "United States",
+  "source": "https://igotyourcandy.com/products/hersheys-cookie-cream-1-55oz-36-count",
+  "originText": "UPC: 034000002399 · Made in the USA",
+  "candidate": {
+    "name": "West Hershey plant",
+    "city": "Hershey",
+    "location": "West Hershey plant, Hershey, Pennsylvania, United States",
+    "sourceUrl": "https://www.thehersheycompany.com/en_us/home/newsroom/press-release/2018-10-24-Celebrating-U-s-Manufacturing-At-North-Americas-Largest-Chocolate-making-Factory.html",
+    "excerpt": "Hershey identifies its West Hershey plant in Pennsylvania as a production site for its Cookies ’n’ Creme line.",
+    "scope": "product_family"
+  }
+}

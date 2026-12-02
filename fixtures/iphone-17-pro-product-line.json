@@ -1,0 +1,61 @@
+{
+  "deviceWeightG": 206,
+  "deviceWeightSource": "https://support.apple.com/en-us/125090",
+  "candidates": [
+    {
+      "name": "Foxconn Zhengzhou, China",
+      "location": "Zhengzhou, China · documented iPhone 17 series site",
+      "scope": "product_family",
+      "country": "China",
+      "sourceUrl": "https://chinalaborwatch.org/wp-content/uploads/2025/09/Foxconn-Report-2025-24-Sept-v2.pdf",
+      "airHub": {
+        "name": "Zhengzhou airport",
+        "point": [
+          113.84,
+          34.5183
+        ],
+        "sourceUrl": "https://opennav.com/pdf/ZHCC/ZHCC-1.pdf"
+      }
+    },
+    {
+      "name": "India · assembly scenario",
+      "location": "India · Chennai is an assumed export hub",
+      "scope": "country_scenario",
+      "country": "India",
+      "sourceUrl": "https://news.bloomberglaw.com/international-trade/apple-expands-iphone-production-in-india-for-us-bound-new-models",
+      "airHub": {
+        "name": "Chennai airport",
+        "point": [
+          80.1736,
+          12.9951
+        ],
+        "sourceUrl": "https://aim-india.aai.aero.in/eaip/eaip-v2-01-2026/eAIP/IN-AD%202.1VOMM-en-GB.html"
+      }
+    }
+  ],
+  "materialsSource": "https://www.apple.com/environment/pdf/products/iphone/iPhone_17_Pro_and_iPhone_17_Pro_Max_PER_Sept2025.pdf",
+  "materials": [
+    {
+      "component": "Enclosure",
+      "value": "Aluminum",
+      "basis": "Apple reports 50% recycled aluminum in the enclosure."
+    },
+    {
+      "component": "Battery",
+      "value": "Cobalt and lithium"
+    },
+    {
+      "component": "Vapor chamber enclosure",
+      "value": "Copper"
+    },
+    {
+      "component": "Display support plate",
+      "value": "Steel"
+    },
+    {
+      "component": "Taptic Engine",
+      "value": "Tungsten and copper"
+    }
+  ],
+  "retailPackaging": "Fiber-based paper packaging"
+}

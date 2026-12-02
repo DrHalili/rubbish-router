@@ -1,0 +1,52 @@
+{
+  "model": "169-100-M",
+  "country": "China",
+  "countrySource": {
+    "url": "https://www.zoro.com/logo-brands-miami-mascot-yard-inflatable-169-100-m/i/G510943740/",
+    "excerpt": "Mfr # 169-100-M · UPC # 806293887263 · Country of Origin China",
+    "scope": "Distributor-reported country of origin"
+  },
+  "construction": [
+    {
+      "kind": "productMaterial",
+      "component": "Inflatable shell",
+      "value": "100% nylon",
+      "url": "https://www.academy.com/p/miami-hurricanes-inflatable-mascot",
+      "scope": "exact_model"
+    },
+    {
+      "kind": "productFabricArea",
+      "component": "Inflatable shell",
+      "value": "4–7 m²",
+      "areaLow": 4,
+      "areaHigh": 7,
+      "url": "https://logobrands.com/products/miami-mascot-yard-inflatable",
+      "scope": "scenario",
+      "basis": "Assumed fabric area for the body, head, wings, and legs of the seven-foot mascot. The product listing establishes height only."
+    },
+    {
+      "kind": "productFabricDensity",
+      "component": "Inflatable shell",
+      "value": "80 g/m²",
+      "densityGsm": 80,
+      "material": "nylon",
+      "url": "https://www.paskal.com.au/70-denier-nylon.html",
+      "scope": "benchmark",
+      "basis": "Reference fabric for inflatable décor."
+    },
+    {
+      "kind": "productComponent",
+      "component": "Blower",
+      "value": "12 V, 1.0 A",
+      "url": "https://logobrands.com/products/miami-mascot-yard-inflatable",
+      "scope": "exact_model"
+    },
+    {
+      "kind": "productComponent",
+      "component": "Lighting",
+      "value": "Three 0.3 W LEDs",
+      "url": "https://logobrands.com/products/miami-mascot-yard-inflatable",
+      "scope": "exact_model"
+    }
+  ]
+}
